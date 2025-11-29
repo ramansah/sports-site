@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone - Your Ultimate Sports Destination</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-blue-600">⚽ SportZone</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition">Home</a>
+                        <a href="#sports" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition">Sports</a>
+                        <a href="#news" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition">News</a>
+                        <a href="#live" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition">Live Scores</a>
+                        <a href="#about" class="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium transition">About</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-700 hover:text-blue-600">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-6 animate-fade-in">
+                    Experience Sports Like Never Before
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto">
+                    Your one-stop destination for live scores, breaking news, match highlights, and everything sports
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#live" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition transform hover:scale-105 shadow-lg">
+                        Watch Live Now
+                    </a>
+                    <a href="#sports" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-600 transition transform hover:scale-105">
+                        Explore Sports
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">50+</div>
+                    <div class="text-gray-600 font-medium">Sports Covered</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">1M+</div>
+                    <div class="text-gray-600 font-medium">Active Users</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">24/7</div>
+                    <div class="text-gray-600 font-medium">Live Updates</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2">1000+</div>
+                    <div class="text-gray-600 font-medium">Daily Articles</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Sports Section -->
+    <section id="sports" class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Popular Sports</h2>
+                <p class="text-xl text-gray-600">Follow your favorite sports and never miss a moment</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center">
+                        <span class="text-6xl">⚽</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Football</h3>
+                        <p class="text-gray-600 mb-4">Premier League, Champions League, World Cup and more</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">View Matches →</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center">
+                        <span class="text-6xl">🏀</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Basketball</h3>
+                        <p class="text-gray-600 mb-4">NBA, EuroLeague, and international competitions</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">View Matches →</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center">
+                        <span class="text-6xl">🎾</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Tennis</h3>
+                        <p class="text-gray-600 mb-4">Grand Slams, ATP, WTA tournaments worldwide</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">View Matches →</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center">
+                        <span class="text-6xl">🏏</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cricket</h3>
+                        <p class="text-gray-600 mb-4">IPL, Test matches, ODIs, and T20 leagues</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">View Matches →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Scores Section -->
+    <section id="live" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Live Scores</h2>
+                <p class="text-xl text-gray-600">Real-time updates from matches happening right now</p>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-lg p-6 border-l-4 border-blue-600">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="w-3 h-3 bg-red-500 rounded-full animate-pulse"></span>
+                                <span class="text-sm font-semibold text-red-600">LIVE</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Manchester United vs Liverpool</h3>
+                            <p class="text-gray-600">Premier League • Old Trafford</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-gray-900">2 - 1</div>
+                            <p class="text-sm text-gray-600">75'</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-gray-400">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="w-3 h-3 bg-red-500 rounded-full animate-pulse"></span>
+                                <span class="text-sm font-semibold text-red-600">LIVE</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Lakers vs Warriors</h3>
+                            <p class="text-gray-600">NBA • Crypto.com Arena</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-gray-900">98 - 95</div>
+                            <p class="text-sm text-gray-600">Q4 8:32</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-gray-400">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="w-3 h-3 bg-red-500 rounded-full animate-pulse"></span>
+                                <span class="text-sm font-semibold text-red-600">LIVE</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Djokovic vs Nadal</h3>
+                            <p class="text-gray-600">Wimbledon • Centre Court</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-gray-900">6-4, 3-2</div>
+                            <p class="text-sm text-gray-600">Set 2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Why Choose SportZone?</h2>
+                <p class="text-xl text-gray-300">Everything you need for the ultimate sports experience</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">📺</div>
+                    <h3 class="text-2xl font-bold mb-4">Live Streaming</h3>
+                    <p class="text-gray-300">Watch your favorite matches live in HD quality with minimal buffering</p>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">📊</div>
+                    <h3 class="text-2xl font-bold mb-4">Detailed Statistics</h3>
+                    <p class="text-gray-300">Get in-depth stats, player performance metrics, and match analysis</p>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">🔔</div>
+                    <h3 class="text-2xl font-bold mb-4">Instant Notifications</h3>
+                    <p class="text-gray-300">Never miss a goal, point, or important moment with real-time alerts</p>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">📱</div>
+                    <h3 class="text-2xl font-bold mb-4">Mobile Friendly</h3>
+                    <p class="text-gray-300">Access all features seamlessly on any device, anywhere, anytime</p>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">🎯</div>
+                    <h3 class="text-2xl font-bold mb-4">Personalized Feed</h3>
+                    <p class="text-gray-300">Customize your feed to follow only the sports and teams you care about</p>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-8 hover:bg-gray-700 transition">
+                    <div class="text-5xl mb-4">🏆</div>
+                    <h3 class="text-2xl font-bold mb-4">Expert Analysis</h3>
+                    <p class="text-gray-300">Read insights from professional analysts and sports journalists</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Latest Sports News</h2>
+                <p class="text-xl text-gray-600">Stay updated with breaking news and trending stories</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600"></div>
+                    <div class="p-6">
+                        <span class="text-sm text-blue-600 font-semibold">Football • 2 hours ago</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">Champions League Quarterfinals Set</h3>
+                        <p class="text-gray-600 mb-4">The draw for the Champions League quarterfinals has been completed, with exciting matchups ahead...</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">Read More →</a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-600"></div>
+                    <div class="p-6">
+                        <span class="text-sm text-orange-600 font-semibold">Basketball • 5 hours ago</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">NBA Playoff Race Heats Up</h3>
+                        <p class="text-gray-600 mb-4">With only 10 games remaining, the playoff picture is becoming clearer as teams battle for positioning...</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">Read More →</a>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600"></div>
+                    <div class="p-6">
+                        <span class="text-sm text-green-600 font-semibold">Tennis • 1 day ago</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">New Grand Slam Record Broken</h3>
+                        <p class="text-gray-600 mb-4">A historic moment in tennis as a new record was set during this year's major tournament...</p>
+                        <a href="#" class="text-blue-600 font-semibold hover:text-blue-700">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Experience Sports Like Never Before?</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                Join millions of sports fans and never miss a moment of the action
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition transform hover:scale-105 shadow-lg">
+                    Sign Up Free
+                </a>
+                <a href="#" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-600 transition transform hover:scale-105">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about" class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">⚽ SportZone</h3>
+                    <p class="text-gray-400">Your ultimate destination for all things sports. Live scores, news, and more.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#sports" class="hover:text-white transition">Sports</a></li>
+                        <li><a href="#news" class="hover:text-white transition">News</a></li>
+                        <li><a href="#live" class="hover:text-white transition">Live Scores</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Sports</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Football</a></li>
+                        <li><a href="#" class="hover:text-white transition">Basketball</a></li>
+                        <li><a href="#" class="hover:text-white transition">Tennis</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cricket</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Connect</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white transition">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 SportZone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
